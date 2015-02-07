@@ -77,5 +77,6 @@ Node.js0.10系でのみビルド確認。0.11/iojsは現状`gulp-sass`とかが�
 過去の黒歴史もちのアーカイブは[Releases](https://github.com/RecoTwExplorer/RecoTwExplorer/releases)参照
 
 ### RecoTwSlack
-このアプリケーションやRecoTwにおいてSlackによるチャットを用意しています。[》RecoTwSlack](https://recotw.slack.com/)仕様上現在は招待せいを取っていますが誰でも参加できるので興味がある方は@chitoku-k(Twitter: [@java_shit](https://twitter.com/java_shit))まで連絡してくださいっ！
+このアプリケーションやRecoTwにおいてSlackによるチャットを用意しています。[≫RecoTwSlack](https://recotw.slack.com/)  
+仕様上現在は招待制を取っていますが、誰でも参加できるので興味がある方は@chitoku-k(Twitter: [@java_shit](https://twitter.com/java_shit))まで連絡してくださいっ！
  
