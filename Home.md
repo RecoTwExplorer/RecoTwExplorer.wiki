@@ -9,7 +9,6 @@ RecoTw Explorer は、[@G2U](https://twitter.com/G2U) 氏作成の黒歴史ツ�
 
 **このWikiは自由に編集出来ます。**
 
-[[_TOC_]]
 
 ### How to contribute
 
