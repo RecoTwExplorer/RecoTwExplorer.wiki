@@ -5,7 +5,7 @@ RecoTw Explorer の wiki へようこそ。
 RecoTw Explorer は MIT ライセンスによるオープンソース・ソフトウェアです。どなたでも開発に参加していただけるほか、機能提案やバグ報告なども常に受け付けています。詳しくは [[Contribution Guide]] をご参照ください。
 
 ## アプリケーションの仕様
-ドキュメントを準備中です。お待ちください。
+[[Documentation]] を参照。技術仕様も併載。
 
 ## ビルド仕様
 Node.js 0.12 系でビルド確認済。依存パッケージは `package.json` ならびに `/bower_components` を参照。
