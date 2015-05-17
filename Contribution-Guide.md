@@ -23,7 +23,7 @@ RecoTw Explorer の開発にご興味をお持ちいただきありがとうご�
     ```sh
     npm install -g gulp
     npm install
-    gulp
+    gulp full
     gulp serve #view on Browser, realtime reload!
     ```
 
