@@ -1,0 +1,13 @@
+RecoTw への登録用ブックマークレットを利用することで、Twitter のページから直接の登録が可能です。
+
+1. 現在表示されているページをブックマークに登録します。
+
+1. 登録したブックマークを編集し、URL を次のものに変更します。
+
+```
+javascript:(function(){window.open("http://recotw.chitoku.jp/register.html?id="+(location.href.match(/^https?:\/\/twitter\.com\/(?:#!\/)?[a-z0-9_]+\/status(?:es)?\/(\d+)$/)||["",""])[1],"RecoTw_register","width=750,height=375,resizable=yes,menubar=no,status=no")}());
+```
+
+URL が変更できたらあとは Twitter でツイートを表示させ、登録したブックマークレットをクリックするだけです！！
+
+![プレビュー](https://pbs.twimg.com/media/CGzJvL8VIAAzZOk.png:orig)
