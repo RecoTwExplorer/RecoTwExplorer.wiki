@@ -5,7 +5,7 @@ RecoTw への登録用ブックマークレットを利用することで、Twit
 1. 登録したブックマークを編集し、URL を次のものに変更します。
 
 ```
-javascript:(function(){window.open("http://recotw.chitoku.jp/register.html?id="+(location.href.match(/^https?:\/\/twitter\.com\/(?:#!\/)?[a-z0-9_]+\/status(?:es)?\/(\d+)/)||["",""])[1],"RecoTw_register","width=750,height=375,resizable=yes,menubar=no,status=no")}());
+javascript:(function(){window.open("http://recotw.chitoku.jp/register.html?id="+(location.href.match(/^https?:\/\/twitter\.com\/(?:#!\/)?[a-zA-Z0-9_]+\/status(?:es)?\/(\d+)/)||["",""])[1],"RecoTw_register","width=750,height=375,resizable=yes,menubar=no,status=no")}());
 ```
 
 URL が変更できたらあとは Twitter でツイートを表示させ、登録したブックマークレットをクリックするだけです！！
