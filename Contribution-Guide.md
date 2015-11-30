@@ -11,7 +11,7 @@ RecoTw Explorer の開発にご興味をお持ちいただきありがとうご�
 
 1. リポジトリをローカルにクローンする
     ```sh
-    git clone https://github.com/yourAccountName/RecoTeExplorer -b develop
+    git clone https://github.com/yourAccountName/RecoTwExplorer -b develop
     ```
 
 1. 新しいブランチを作成してそれに切り替える
